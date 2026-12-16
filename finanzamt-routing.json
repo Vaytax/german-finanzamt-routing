@@ -1,0 +1,426 @@
+{
+  "meta": {
+    "title": "Which German tax office handles a foreign company’s VAT",
+    "source": "https://www.gesetze-im-internet.de/ustzustv/__1.html",
+    "checked": "2026-12-16",
+    "licence": "CC-BY-4.0",
+    "publisher": "Vaytax",
+    "url": "https://vaytax.com/finanzamt-lookup"
+  },
+  "routing": [
+    {
+      "country_code": "AT",
+      "country": "Austria",
+      "condition": "",
+      "finanzamt": "Finanzamt München",
+      "federal_state": "Bayern",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 19 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "BY",
+      "country": "Belarus",
+      "condition": "",
+      "finanzamt": "Finanzamt Magdeburg",
+      "federal_state": "Sachsen-Anhalt",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 33 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "BE",
+      "country": "Belgium",
+      "condition": "",
+      "finanzamt": "Finanzamt Trier",
+      "federal_state": "Rheinland-Pfalz",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 1 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "BG",
+      "country": "Bulgaria",
+      "condition": "",
+      "finanzamt": "Finanzamt Neuwied",
+      "federal_state": "Rheinland-Pfalz",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 2 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "CN",
+      "country": "China",
+      "condition": "",
+      "finanzamt": "Finanzamt Berlin International",
+      "federal_state": "Berlin",
+      "legal_basis": "§ 1 Abs. 2 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "HR",
+      "country": "Croatia",
+      "condition": "",
+      "finanzamt": "Finanzamt Kassel",
+      "federal_state": "Hessen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 11 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "CZ",
+      "country": "Czech Republic",
+      "condition": "",
+      "finanzamt": "Finanzamt Chemnitz-Süd",
+      "federal_state": "Sachsen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 29 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "DK",
+      "country": "Denmark",
+      "condition": "",
+      "finanzamt": "Finanzamt Flensburg",
+      "federal_state": "Schleswig-Holstein",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 3 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "EE",
+      "country": "Estonia",
+      "condition": "",
+      "finanzamt": "Finanzamt Rostock",
+      "federal_state": "Mecklenburg-Vorpommern",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 4 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "FI",
+      "country": "Finland",
+      "condition": "",
+      "finanzamt": "Finanzamt Bremen",
+      "federal_state": "Bremen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 5 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "FR",
+      "country": "France",
+      "condition": "",
+      "finanzamt": "Finanzamt Offenburg",
+      "federal_state": "Baden-Württemberg",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 6 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "GR",
+      "country": "Greece",
+      "condition": "",
+      "finanzamt": "Finanzamt Berlin International",
+      "federal_state": "Berlin",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 8 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "HK",
+      "country": "Hong Kong",
+      "condition": "",
+      "finanzamt": "Finanzamt Berlin International",
+      "federal_state": "Berlin",
+      "legal_basis": "§ 1 Abs. 2 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "HU",
+      "country": "Hungary",
+      "condition": "",
+      "finanzamt": "Finanzamt Nürnberg",
+      "federal_state": "Bayern",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 32 UStZustV",
+      "note": "The regulation still says \"Zentralfinanzamt Nürnberg\"; since 1 January 2026 the office is called Finanzamt Nürnberg (Federal Ministry of Finance notice, BStBl 2026 I p. 3)."
+    },
+    {
+      "country_code": "IE",
+      "country": "Ireland",
+      "condition": "",
+      "finanzamt": "Finanzamt Hamburg-Nord",
+      "federal_state": "Hamburg",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 9 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "IM",
+      "country": "Isle of Man",
+      "condition": "",
+      "finanzamt": "Finanzamt Hannover-Nord",
+      "federal_state": "Niedersachsen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 7 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "IT",
+      "country": "Italy",
+      "condition": "",
+      "finanzamt": "Finanzamt München",
+      "federal_state": "Bayern",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 10 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "JP",
+      "country": "Japan",
+      "condition": "",
+      "finanzamt": "Finanzamt Berlin International",
+      "federal_state": "Berlin",
+      "legal_basis": "§ 1 Abs. 2 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "LV",
+      "country": "Latvia",
+      "condition": "",
+      "finanzamt": "Finanzamt Bremen",
+      "federal_state": "Bremen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 12 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "LI",
+      "country": "Liechtenstein",
+      "condition": "",
+      "finanzamt": "Finanzamt Konstanz",
+      "federal_state": "Baden-Württemberg",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 13 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "LT",
+      "country": "Lithuania",
+      "condition": "",
+      "finanzamt": "Finanzamt Mühlhausen",
+      "federal_state": "Thüringen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 14 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "LU",
+      "country": "Luxembourg",
+      "condition": "",
+      "finanzamt": "Finanzamt Saarbrücken I",
+      "federal_state": "Saarland",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 15 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "MC",
+      "country": "Monaco",
+      "condition": "",
+      "finanzamt": "Finanzamt Offenburg",
+      "federal_state": "Baden-Württemberg",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 6 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "NL",
+      "country": "Netherlands",
+      "condition": "",
+      "finanzamt": "Finanzamt Kleve",
+      "federal_state": "Nordrhein-Westfalen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 17 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "MK",
+      "country": "North Macedonia",
+      "condition": "",
+      "finanzamt": "Finanzamt Berlin International",
+      "federal_state": "Berlin",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 16 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "NO",
+      "country": "Norway",
+      "condition": "",
+      "finanzamt": "Finanzamt Bremen",
+      "federal_state": "Bremen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 18 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "PL",
+      "country": "Poland",
+      "condition": "Surname or company name starts with A-G",
+      "finanzamt": "Finanzamt Hameln-Holzminden",
+      "federal_state": "Niedersachsen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 20 Buchst. a UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "PL",
+      "country": "Poland",
+      "condition": "Surname or company name starts with H-L (incl. Ł)",
+      "finanzamt": "Finanzamt Oranienburg",
+      "federal_state": "Brandenburg",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 20 Buchst. b UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "PL",
+      "country": "Poland",
+      "condition": "Surname or company name starts with M-R",
+      "finanzamt": "Finanzamt Cottbus",
+      "federal_state": "Brandenburg",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 20 Buchst. c UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "PL",
+      "country": "Poland",
+      "condition": "Surname or company name starts with S-Z (incl. Ż)",
+      "finanzamt": "Finanzamt Nördlingen",
+      "federal_state": "Bayern",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 20 Buchst. d UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "PL",
+      "country": "Poland",
+      "condition": "Company uses a One-Stop-Shop procedure (§ 18 Abs. 4e, § 18j or § 18k UStG), whatever its name",
+      "finanzamt": "Finanzamt Cottbus",
+      "federal_state": "Brandenburg",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 20 Buchst. e UStZustV",
+      "note": "Overrides the four name rules."
+    },
+    {
+      "country_code": "PT",
+      "country": "Portugal",
+      "condition": "",
+      "finanzamt": "Finanzamt Kassel",
+      "federal_state": "Hessen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 21 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "RO",
+      "country": "Romania",
+      "condition": "",
+      "finanzamt": "Finanzamt Chemnitz-Süd",
+      "federal_state": "Sachsen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 22 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "RU",
+      "country": "Russia",
+      "condition": "",
+      "finanzamt": "Finanzamt Magdeburg",
+      "federal_state": "Sachsen-Anhalt",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 23 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "SK",
+      "country": "Slovakia",
+      "condition": "",
+      "finanzamt": "Finanzamt Chemnitz-Süd",
+      "federal_state": "Sachsen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 26 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "SI",
+      "country": "Slovenia",
+      "condition": "",
+      "finanzamt": "Finanzamt Oranienburg",
+      "federal_state": "Brandenburg",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 28 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "KR",
+      "country": "South Korea",
+      "condition": "",
+      "finanzamt": "Finanzamt Berlin International",
+      "federal_state": "Berlin",
+      "legal_basis": "§ 1 Abs. 2 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "ES",
+      "country": "Spain",
+      "condition": "",
+      "finanzamt": "Finanzamt Kassel",
+      "federal_state": "Hessen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 27 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "SE",
+      "country": "Sweden",
+      "condition": "",
+      "finanzamt": "Finanzamt Hamburg-Nord",
+      "federal_state": "Hamburg",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 24 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "CH",
+      "country": "Switzerland",
+      "condition": "",
+      "finanzamt": "Finanzamt Konstanz",
+      "federal_state": "Baden-Württemberg",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 25 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "TR",
+      "country": "Turkey",
+      "condition": "",
+      "finanzamt": "Finanzamt Dortmund-Unna",
+      "federal_state": "Nordrhein-Westfalen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 30 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "UA",
+      "country": "Ukraine",
+      "condition": "",
+      "finanzamt": "Finanzamt Magdeburg",
+      "federal_state": "Sachsen-Anhalt",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 31 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "AE",
+      "country": "United Arab Emirates",
+      "condition": "",
+      "finanzamt": "Finanzamt Berlin International",
+      "federal_state": "Berlin",
+      "legal_basis": "§ 1 Abs. 2 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "GB",
+      "country": "United Kingdom",
+      "condition": "",
+      "finanzamt": "Finanzamt Hannover-Nord",
+      "federal_state": "Niedersachsen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 7 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "US",
+      "country": "United States",
+      "condition": "",
+      "finanzamt": "Finanzamt Bonn-Innenstadt",
+      "federal_state": "Nordrhein-Westfalen",
+      "legal_basis": "§ 1 Abs. 1 Satz 1 Nr. 34 UStZustV",
+      "note": ""
+    },
+    {
+      "country_code": "*",
+      "country": "All other countries",
+      "condition": "",
+      "finanzamt": "Finanzamt Berlin International",
+      "federal_state": "Berlin",
+      "legal_basis": "§ 1 Abs. 2 UStZustV",
+      "note": ""
+    }
+  ]
+}
